@@ -21,7 +21,7 @@ export default function Home() {
 
     const updateCounter = () => {
       const now = new Date();
-      const difference = now - startDate; // İki tarih arasındaki fark (milisaniye)
+      const difference = now.getTime() - startDate.getTime(); // İki tarih arasındaki fark (milisaniye) // İki tarih arasındaki fark (milisaniye)
 
       // Milisaniyeyi yıl, ay, gün, saat, dakika ve saniyeye çevirme matematiği
       const years = Math.floor(difference / (1000 * 60 * 60 * 24 * 365.25));
