@@ -1,0 +1,84 @@
+{
+  "messages": [
+    "Bana her zaman destek olduğun ve yanımda hissettirdiğin için...",
+    "Gülüşünle en kötü günlerimi bile aydınlatabildiğin için...",
+    "Birlikte saçmalayabildiğimiz ve hep kendimiz olabildiğimiz için...",
+    "Bana dünyadaki en özel insanmışım gibi hissettirdiğin için...",
+    "Sadece sevgilim değil, aynı zamanda en yakın arkadaşım olduğun için...",
+    "Hayatın karmaşası içinde bana sığınabileceğim en gerçek ve huzurlu limanı sunduğun için...",
+    "Bana baktığında hissettirdiğin o sarsılmaz aidiyet duygusu ve yuvada olma hissi için...",
+    "Hedeflerime yürürken tökezlediğim anlarda, mantıklı ve şefkatli desteğinle beni yeniden ayağa kaldırdığın için...",
+    "Başarılarımı kendi başarınmış gibi içtenlikle kutlayıp, kendime olan inancımı pekiştirdiğin için...",
+    "İki yılımızı sadece geçen bir zaman dilimi değil, sağlam temelleri olan bir geleceğin en güzel inşası yaptığın için...",
+    "Sadece dünüme ve bugünüme değil, yarınlarıma da anlam kattığın için...",
+    "Bana sevmeyi ve sevilmeyi en gerçek haliyle öğrettiğin için..."
+  ],
+  
+  "timeline": 
+[
+  {
+    "id": 1,
+    "date": "Haziran 2023",
+    "title": "İlk Tanışma",
+    "description": "İlk bakışta elektrik çarpmış gibi hissetmeme vesile olacak o ilk an.",
+    "images": ["./images/ilk-tanisma.jpeg"]
+  },
+  {
+    "id": 2,
+    "date": "2 Mayıs 2024",
+    "title": "İlk Buluşma",
+    "description": "Uzun uğraşlar sonucu gerçekleşen o özel gün, birlikte geçireceğimiz anılarımızın ilki.",
+    "images": ["./images/ilk-bulusma.jpeg","./images/ilk-bulusma2.jpeg", "./images/ilk-bulusma3.jpeg"]
+    
+  },
+  {
+    "id": 3,
+    "date": "5 Ekim 2024",
+    "title": "En sevdiğimiz fotoğraf ve birbirimize aşkla baktığımız o anlar",
+    "description": "Teknofest'te çekilen o fotoğraf, birbirimize olan sevgimizi en güzel şekilde yansıttığı için özel.",
+    "images": ["./images/en-sevdigimiz.jpeg", "./images/ask-bakisi.jpeg"]
+    
+  },
+  {
+    "id": 4,
+    "date": "13 Ekim 2024",
+    "title": "Uzak olsakta özel günlermizde hep birlikte olduk.",
+    "description": "Uzak mesafeye rağmen özel günlerimizde birbirimize olan sevgimizi hissettirebildiğimiz için özel.",
+    "images": ["./images/dogum-gunu.jpeg"]
+    
+  },
+  {
+    "id": 5,
+    "date": "2 Mayıs 2025",
+    "title": "İlk Yılımızı Kutladık",
+    "description": "Bir yıl boyunca birlikte geçirdiğimiz her anı değerli her anı özel bir yıl.",
+    "images": ["./images/ilk-yil.jpeg", "./images/bir-yil-dump.jpeg"]
+    
+  },
+  {
+    "id": 6,
+    "date": "11 Ekim 2025",
+    "title": "Tam bitti derken birbirimize olan sevgimizi daha da güçlendirdik, Tam bitti dediğimiz yerde güller açtırdık.",
+    "description": "Zor zamanlarda birbirimize olan sevgimizi daha da güçlendirdiğimiz ve her şeye rağmen birbirimizi sevmeye devam ettiğimiz için özel.",
+    "images": ["./images/ayrilik.jpeg", "./images/huzurlu-opucuk.jpeg", "./images/eli-elime.jpeg"]
+    
+  },
+    {
+      "id": 7,
+      "date": "2 Mayıs 2026",
+      "title": "Vee ikinci yılımıza girdik",
+      "description": "İkinci yılımızda birbirimize olan sevgimizi daha da derinleştirdiğimiz ve birlikte geçirdiğimiz her anı daha da özel kıldığımız için özel.",
+      "images": ["./images/huzurlu-opusme.jpeg", "./images/sirin-rabis.jpeg", "./images/cift-kombin.jpeg"]
+      
+    },
+    {
+      "id": 8,
+      "date": "2 Mayıs 2024 - ∞",
+      "title": "SENİ HEP SEVECEĞİM",
+      "description": "Ne kadar zorlansakta, ne kadar uzak olsak da birbirimizi sevmeye devam etmeyi ve sonsuza kadar birbirimizin yanında olmayı Rabbimden diliyorum",
+      "images": ["./images/son.jpeg"]
+      
+    }
+    
+]
+}
